@@ -1,0 +1,215 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trabajo de Arquitectura de la Computación</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Trabajo de Arquitectura de la Computación</h1>
+  </header>
+
+  <nav class="menu">
+    <button id="menuToggle" class="hamburguesa" aria-expanded="false" aria-controls="menuList">☰</button>
+    <ul id="menuList" class="menu-list">
+      <li><a href="#" data-section="home">Inicio</a></li>
+      <li><a href="#" data-section="unidad1">Microprocesador</a></li>
+      <li><a href="#" data-section="unidad2">Memoria</a></li>
+      <li><a href="#" data-section="unidad3">Entrada y Salida (I/O)</a></li>
+      <li><a href="#" data-section="unidad4">Arquitectura de Computadoras</a></li>
+      <li><a href="#" data-section="unidad5">Sistemas Operativos</a></li>
+      <li><a href="#" data-section="unidad6">Redes y Comunicación</a></li>
+      <li><a href="#" data-section="unidad7">Inteligencia Artificial para Informáticos</a></li>
+      <li><a href="#" data-section="unidad8">Alan Turing: ¿Puede pensar una máquina?</a></li>
+    </ul>
+  </nav>
+
+  <main id="home" class="visible">
+    <h2>Importancia de la Arquitectura de la Computación</h2>
+    <p>
+      La Arquitectura de la Computación define cómo se estructura, comunica y optimiza cada componente de un sistema informático. 
+      Su comprensión permite diseñar hardware y software eficientes, estables y escalables, garantizando el máximo rendimiento.
+    </p>
+  </main>
+
+  <!-- UNIDAD 1 -->
+  <section id="unidad1" class="unidad">
+    <h2>Microprocesador</h2>
+    <p>El microprocesador es el núcleo del sistema computacional y su función principal es ejecutar instrucciones y procesar datos. Está compuesto por varios elementos esenciales: la Unidad Aritmético-Lógica (ALU), que realiza operaciones matemáticas, lógicas y comparaciones; la Unidad de Control (CU), que coordina todas las operaciones del procesador, decodifica las instrucciones y controla el flujo de datos; y los registros, que son pequeñas unidades de almacenamiento de datos e instrucciones temporales, utilizadas para acelerar el acceso a información frecuente.</p>
+    <p>El bus interno permite la comunicación entre la ALU, los registros, la memoria y otros componentes, transportando información de manera eficiente.</p>
+    <p>El ciclo de instrucción del microprocesador consta de tres etapas principales: captura, decodificación y ejecución. Durante la captura, se obtiene la instrucción desde la memoria; en la decodificación, la unidad de control interpreta qué operación debe realizar la ALU; finalmente, en la ejecución, se realiza la operación y se almacenan los resultados.</p>
+    <p>Los microprocesadores se clasifican principalmente en CISC (Complex Instruction Set Computer), que poseen un conjunto de instrucciones amplio y complejo, permitiendo realizar operaciones sofisticadas con menos líneas de código, y RISC (Reduced Instruction Set Computer), que tienen instrucciones simples y rápidas, optimizando la ejecución a gran velocidad. El rendimiento de un microprocesador depende de factores como la frecuencia de reloj, que determina la velocidad de procesamiento de instrucciones por segundo, el número de núcleos, que permite realizar múltiples operaciones simultáneamente, y el tamaño y jerarquía de la memoria caché, que optimiza el acceso a datos frecuentemente usados.</p>
+  </section>
+
+  <!-- UNIDAD 2 -->
+  <section id="unidad2" class="unidad">
+    <h2>Memoria</h2>
+    <p>La memoria es el componente encargado de almacenar datos e instrucciones que el microprocesador necesita para funcionar. Los principales tipos de memoria incluyen:</p>
+    <ul>
+      <li><strong>ROM (Read-Only Memory):</strong> Memoria de solo lectura, no volátil, utilizada para almacenar información permanente, como el firmware del sistema.</li>
+      <li><strong>RAM (Random Access Memory):</strong> Memoria volátil que permite lectura y escritura, utilizada para almacenar temporalmente datos de programas en ejecución.</li>
+      <li><strong>Memoria caché:</strong> Memoria de alta velocidad intermedia entre CPU y RAM, diseñada para reducir la latencia de acceso a datos críticos.</li>
+      <li><strong>Memoria virtual:</strong> Técnica que utiliza espacio en disco para expandir temporalmente la memoria disponible, permitiendo que los programas ejecuten operaciones que requieren más memoria de la físicamente instalada.</li>
+    </ul>
+    <p>Las características fundamentales de la memoria incluyen velocidad de acceso, que determina la rapidez con que el procesador puede leer o escribir datos; capacidad, que indica cuántos datos puede almacenar; y costo por bit, que influye en la elección del tipo de memoria según el presupuesto y la necesidad de velocidad.</p>
+    <p>La memoria se organiza jerárquicamente: registros (más rápidos y pequeños) → caché → RAM → memoria secundaria (discos duros, SSD), optimizando la eficiencia del sistema. El direccionamiento puede ser secuencial, accediendo a datos en orden, o aleatorio, permitiendo acceder a cualquier ubicación en cualquier momento.</p>
+  </section>
+
+  <!-- UNIDAD 3 -->
+  <section id="unidad3" class="unidad">
+    <h2>Entrada y Salida (I/O)</h2>
+    <p>Los dispositivos de entrada y salida permiten la interacción entre la computadora y el usuario, facilitando la entrada de datos y la obtención de resultados.</p>
+    <ul>
+      <li><strong>Dispositivos de entrada:</strong> teclado, mouse, escáner, micrófono, cámaras.</li>
+      <li><strong>Dispositivos de salida:</strong> monitor, impresora, altavoces, proyectores.</li>
+    </ul>
+    <p>Existen tres métodos de control de dispositivos:</p>
+    <ul>
+      <li><strong>Programado:</strong> La CPU gestiona directamente el dispositivo, verificando constantemente su estado.</li>
+      <li><strong>Por interrupción:</strong> El dispositivo envía señales a la CPU cuando requiere atención, liberando a la CPU de la supervisión constante.</li>
+      <li><strong>DMA (Acceso Directo a Memoria):</strong> Permite transferir datos entre memoria y dispositivo sin intervención de la CPU, acelerando el proceso y optimizando recursos.</li>
+    </ul>
+  </section>
+
+  <!-- UNIDAD 4 -->
+  <section id="unidad4" class="unidad">
+    <h2>Arquitectura de Computadoras</h2>
+    <p>La arquitectura de computadoras define la estructura y funcionamiento general de un sistema informático, incluyendo hardware, organización de memoria, comunicación entre componentes y diseño de procesadores.</p>
+    <p><strong>Modelos principales:</strong></p>
+    <ul>
+      <li><strong>Von Neumann:</strong> Utiliza una memoria única para almacenar instrucciones y datos, simplificando el diseño pero generando el conocido "cuello de botella" en el acceso a memoria.</li>
+      <li><strong>Harvard:</strong> Mantiene memorias separadas para instrucciones y datos, aumentando la velocidad de acceso y eficiencia en la ejecución de programas.</li>
+    </ul>
+    <p><strong>Tipos de arquitectura:</strong></p>
+    <ul>
+      <li><strong>Monoprocesador:</strong> Un solo núcleo de procesamiento central.</li>
+      <li><strong>Multiprocesador:</strong> Varios núcleos que permiten paralelismo, mejorando el rendimiento en tareas simultáneas.</li>
+    </ul>
+    <p><strong>Paralelismo:</strong></p>
+    <ul>
+      <li><strong>A nivel de instrucción:</strong> Permite que múltiples instrucciones se ejecuten al mismo tiempo dentro del mismo procesador.</li>
+      <li><strong>A nivel de datos:</strong> Permite procesar varios datos simultáneamente, útil en gráficos, análisis de grandes volúmenes de información y cálculos científicos.</li>
+    </ul>
+    <p><strong>Componentes clave:</strong></p>
+    <ul>
+      <li>Unidad de procesamiento central.</li>
+      <li>Memoria principal y secundaria.</li>
+      <li>Sistemas de comunicación interna (buses y canales).</li>
+    </ul>
+    <p>La arquitectura define también cómo el sistema coordina tareas, gestiona memoria y distribuye recursos entre programas activos.</p>
+  </section>
+
+  <!-- UNIDAD 5 -->
+  <section id="unidad5" class="unidad">
+    <h2>Sistemas Operativos</h2>
+    <p>El sistema operativo actúa como intermediario entre hardware y software, gestionando recursos y asegurando la ejecución eficiente de tareas.</p>
+    <p><strong>Funciones principales:</strong></p>
+    <ul>
+      <li><strong>Gestión de memoria:</strong> Asignación y liberación de espacio para programas.</li>
+      <li><strong>Planificación de procesos:</strong> Organización de ejecución de tareas, garantizando que la CPU atienda todos los procesos sin conflictos.</li>
+      <li><strong>Control de dispositivos I/O:</strong> Coordina el funcionamiento de dispositivos de entrada y salida.</li>
+      <li><strong>Gestión de archivos:</strong> Permite crear, almacenar, modificar y acceder a información de manera organizada.</li>
+    </ul>
+    <p>Ejemplos de sistemas operativos: Windows, Linux, macOS, cada uno con particularidades en interfaz, compatibilidad y manejo de recursos.</p>
+  </section>
+
+  <!-- UNIDAD 6 -->
+  <section id="unidad6" class="unidad">
+    <h2>Redes y Comunicación</h2>
+    <p>Las redes permiten la interconexión de múltiples sistemas, facilitando intercambio de información y recursos.</p>
+    <p><strong>Conceptos clave:</strong></p>
+    <ul>
+      <li><strong>Protocolos:</strong> Conjunto de reglas que gobiernan la comunicación entre dispositivos.</li>
+      <li><strong>Topologías:</strong> Formas en que los dispositivos se conectan (estrella, anillo, bus, malla).</li>
+      <li><strong>Medios de transmisión:</strong> Cableado (cobre, fibra óptica) o inalámbrico.</li>
+    </ul>
+    <p><strong>Tipos de redes:</strong></p>
+    <ul>
+      <li><strong>LAN (Local Area Network):</strong> Red local de corto alcance.</li>
+      <li><strong>MAN (Metropolitan Area Network):</strong> Red que abarca áreas más grandes, como ciudades.</li>
+      <li><strong>WAN (Wide Area Network):</strong> Red extensa, conecta múltiples regiones o países.</li>
+    </ul>
+    <p><strong>Factores de rendimiento:</strong></p>
+    <ul>
+      <li>Velocidad de transmisión de datos (Gbps).</li>
+      <li>Latencia o tiempo de respuesta.</li>
+      <li>Confiabilidad de la comunicación.</li>
+    </ul>
+  </section>
+
+  <!-- UNIDAD 7 -->
+  <section id="unidad7" class="unidad">
+    <h2>Inteligencia Artificial para Informáticos</h2>
+    <p>La Inteligencia Artificial (IA) es la disciplina de la informática que busca simular la inteligencia humana en sistemas computacionales, permitiendo que las máquinas aprendan, razonen y tomen decisiones autónomas.</p>
+    <p><strong>Ramas de la IA:</strong></p>
+    <ul>
+      <li><strong>IA débil o estrecha (Narrow AI):</strong> Especializada en tareas concretas, como asistentes virtuales, reconocimiento de voz y sistemas de recomendación.</li>
+      <li><strong>IA general (AGI – Artificial General Intelligence):</strong> Capaz de realizar cualquier tarea intelectual humana.</li>
+      <li><strong>IA fuerte o superinteligencia:</strong> Inteligencia hipotética que supera la capacidad humana en todos los aspectos, aún en desarrollo teórico.</li>
+    </ul>
+    <p><strong>Técnicas principales:</strong></p>
+    <ul>
+      <li><strong>Aprendizaje automático (Machine Learning):</strong> Permite que los sistemas aprendan de los datos sin programación explícita. Tipos: supervisado, no supervisado y por refuerzo.</li>
+      <li><strong>Redes neuronales artificiales:</strong> Modelos inspirados en el cerebro humano, útiles en predicción y clasificación de datos.</li>
+      <li><strong>Procesamiento de lenguaje natural (NLP):</strong> Permite interpretar y generar lenguaje humano.</li>
+      <li><strong>Sistemas expertos:</strong> Imitan la toma de decisiones de un especialista en un área específica.</li>
+      <li><strong>Visión por computadora:</strong> Analiza imágenes y videos para tomar decisiones o reconocer patrones.</li>
+    </ul>
+    <p><strong>Aplicaciones:</strong></p>
+    <ul>
+      <li><strong>Informática:</strong> automatización de procesos, análisis de datos, ciberseguridad.</li>
+      <li><strong>Industria:</strong> robots inteligentes, mantenimiento predictivo, optimización de producción.</li>
+      <li><strong>Salud:</strong> diagnóstico asistido, análisis de imágenes médicas, seguimiento de pacientes.</li>
+      <li><strong>Educación:</strong> tutores inteligentes, sistemas de recomendación, aprendizaje personalizado.</li>
+      <li><strong>Entretenimiento:</strong> videojuegos adaptativos, generación de contenido, personalización de experiencias.</li>
+    </ul>
+    <p><strong>Retos:</strong></p>
+    <ul>
+      <li><strong>Éticos:</strong> privacidad, sesgos en datos, decisiones autónomas.</li>
+      <li><strong>Técnicos:</strong> necesidad de grandes volúmenes de datos y alta capacidad de procesamiento.</li>
+      <li><strong>Legales:</strong> responsabilidad de acciones tomadas por sistemas de IA y regulación de su uso.</li>
+    </ul>
+    <p><strong>Importancia para informáticos:</strong></p>
+    <p>Comprender la IA permite a los profesionales optimizar procesos, crear sistemas inteligentes y aprovechar oportunidades laborales en áreas de desarrollo de software, ciencia de datos, automatización y seguridad informática.</p>
+    <h3>Podcast: Introducción a la Inteligencia Artificial</h3>
+    <audio controls>
+      <source src="podcast.m4a" type="audio/mp4">
+      Tu navegador no soporta el elemento de audio. <a href="podcast.m4a">Descarga el podcast aquí</a>.
+    </audio>
+    <p>Descripción breve del podcast: En este episodio, exploramos los fundamentos de la IA y su impacto en la informática.</p>
+  </section>
+
+  <!-- UNIDAD 8 -->
+  <section id="unidad8" class="unidad">
+    <h2>Alan Turing: ¿Puede pensar una máquina?</h2>
+    <p>
+      Alan Turing fue un matemático británico considerado el padre de la informática moderna. 
+      En 1936 desarrolló el concepto de la Máquina de Turing, un modelo teórico que define el funcionamiento lógico 
+      de cualquier computadora moderna. Este modelo permitió entender que cualquier problema matemático puede resolverse 
+      si se expresa mediante un algoritmo.
+    </p>
+    <p>
+      Durante la Segunda Guerra Mundial, Turing lideró el equipo de Bletchley Park en el descifrado del código Enigma, 
+      utilizado por el ejército alemán. Su trabajo redujo la duración del conflicto y salvó millones de vidas.
+    </p>
+    <p>
+      Además, propuso el Test de Turing, un método para evaluar si una máquina puede pensar de manera similar a un ser humano. 
+      Su legado sigue vigente en la inteligencia artificial, la lógica computacional y la filosofía de la mente.
+    </p>
+  </section>
+
+  <!-- RESTO (vacías por ahora) -->
+  <section id="unidad9" class="unidad">
+    <h2>Unidad 9</h2>
+    <p>Contenido en desarrollo...</p>
+  </section>
+
+  <footer>
+    <p>Instituto • Trabajo de Arquitectura de la Computación</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
